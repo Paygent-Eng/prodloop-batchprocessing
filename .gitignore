@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+*.env
+!.env.example
+
+# GCP credentials (never commit)
+gcp-auth-json/
+*.json
+!*.json.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
