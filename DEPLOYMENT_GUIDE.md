@@ -612,7 +612,7 @@ gcloud logging read "resource.type=cloud_run_job AND resource.labels.job_name=pr
 | Feature | VM + Cron | Cloud Scheduler + Run |
 |---------|-----------|----------------------|
 | **Monthly Cost** | $5-15 | $0.10-0.50 |
-| **Setup Difficulty** | ⭐⭐ Medium | ⭐⭐⭐ Advanced |
+| **Setup Difficulty** |  Medium |  Advanced |
 | **Maintenance** | Medium (OS updates) | Low (managed) |
 | **Scaling** | Manual | Automatic |
 | **Logs** | File-based | Cloud Logging |
